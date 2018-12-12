@@ -1,4 +1,5 @@
 #  Ambari集成Hue过程详解  
+####   author:高铭    time:2018-12-12 16:45:00  
 ##  一.手动安装及编译Hue  
 1.  安装必要的组件依赖  
 ```javascript
