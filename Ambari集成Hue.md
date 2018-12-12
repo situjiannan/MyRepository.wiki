@@ -58,7 +58,7 @@
 1.  修改时间，修改hadoop，beeswax，impala，yarn,zookpeer,oozie 等等你希望的组件 ,详情请参考我的hue.ini或者官方文档，部分修改如图所示：
 2.  进入/usr/local/hue/build/env/bin/目录，执行如下两条命令：
 *  `./hue syncdb` 此时询问你是否要创建一个超级用户的权限，请暂时不要，would you like to create one now ? 输入`no`
-*  `./hue migrate` 
+*  `./hue migrate`   
 3.如果你在数据库发现了这些表，说明你安装成功了：   
         
 ##  三.启动Hue，输入你的账户密码   
@@ -76,7 +76,7 @@
         
 4.  然后你就可以在ambari上add Service，选择hue按照步骤进行安装。  
     
-5.  安装的过程的配置如下：  
+5.  安装的过程中配置情况请参考[Hue官网安装配置教程](http://gethue.com/hadoop-hue-3-on-hdp-installation-tutorial/)，主要是在ambari的UI页面对关系型数据库进行配置  
     
 6.  安装的时候你可能遇到如下bug报错：    
         解决方法是修改hue-env的文件：找到hue_user，做如下修改:  
