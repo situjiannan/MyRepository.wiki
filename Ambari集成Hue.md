@@ -31,8 +31,7 @@
                           make[1]: 离开目录“/root/tools/hue-4.0.0/desktop”
                           make: *** [install-desktop] 错误 2
                    ```  
-            问题原因：社区版的mysql,用的非社区版的mysql-devel,需要下载社区版的mysql-community-devel，你可以使用 `rpm -qa | grep mysql` 或者 `yum list installed | grep mysql` 查看你的mysql版本，  
-              结果类似如下   
+            问题原因：社区版的mysql,用的非社区版的mysql-devel,需要下载社区版的mysql-community-devel，你可以使用 `rpm -qa | grep mysql` 或者 `yum list installed | grep mysql` 查看你的mysql版本，结果类似如下   
              ```
                   mysql-community-server-5.7.19-1.el7.x86_64
                   mysql-community-common-5.7.19-1.el7.x86_64
