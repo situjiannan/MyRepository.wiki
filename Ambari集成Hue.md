@@ -79,8 +79,7 @@
     
 6.  安装的时候你可能遇到如下bug报错：    
         解决方法是修改hue-env的文件：找到hue_user，做如下修改:  
-        ```
-          <property>  
+        `<property>  
               <name>hue_user</name>  
               <value>hue</value>  
               <display-name>Hue User</display-name>  
@@ -101,8 +100,7 @@
                  </user-groups>  
               </value-attributes>  
               <on-ambari-upgrade add="true"/>  
-          </property>  
-         ```   
+          </property> `
 ##  五.参考链接  
     以下都是我阅读过的CSDN上的一些安装文章，你觉得有需要，可以进行阅读：  
 *  [ambari集成hue 文章一](https://www.cnblogs.com/xupccc/p/9583656.html)
